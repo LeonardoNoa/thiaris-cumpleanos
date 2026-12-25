@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>✨ Thiaris · Noche de cumpleaños ✨</title>
+    <meta
+      name="description"
+      content="Un regalo interactivo para Thiaris, 26 de diciembre."
+    />
+
+    <!-- Fuentes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Dancing+Script:wght@500;700&family=Quicksand:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Hoja de estilos externa -->
+    <link rel="stylesheet" href="css/estilo.css" />
+  </head>
+  <body>
+    <!-- Lienzos de efectos de fondo -->
+    <canvas id="canvasEstrellas" aria-hidden="true"></canvas>
+    <canvas id="canvasFuego" aria-hidden="true"></canvas>
+    <canvas id="canvasConfeti" aria-hidden="true"></canvas>
+
+    <!-- Canción de fondo: coloca tu archivo en audio/cancion.mp3 -->
+    <audio id="musicaFondo" loop preload="auto" aria-hidden="true"></audio>
+
+    <!-- ================= BARRA DE NAVEGACIÓN ================= -->
+    <nav class="barra" aria-label="Navegación principal">
+      <div class="marca">
+        Thiaris<small>noche mágica · 26 de diciembre</small>
+      </div>
+      <ul class="menu">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#sobre">Sobre ti</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#razones">Razones</a></li>
+        <li><a href="#deseos">Deseos</a></li>
+        <li><a href="#fiesta">Fiesta</a></li>
+        <li><a href="#carta">Carta</a></li>
+      </ul>
+    </nav>
+
+    <!-- ================= HERO ================= -->
+    <header class="heroe" id="inicio">
+      <div class="heroe-contenido">
+        <span class="kicker">✨ Una noche hecha para ti</span>
+        <h1>Que esta noche brille,<br /><span class="script">Thiaris</span></h1>
+        <p class="sub-titulo">
+          Estrellas, luna y ritmo de marinera para celebrar tu día.
+        </p>
+        <p class="texto">
+          Recorre esta noche con calma, toca las tarjetas, abre la carta, pide
+          un deseo y deja caer el confeti cuando llegue la fiesta. 💕
+        </p>
+        <div class="heroe-acciones">
+          <a class="btn-principal" href="#carta">✉️ Abrir mi carta</a>
+          <a class="btn-fantasma" href="#deseos">✨ Pide un deseo</a>
+        </div>
+      </div>
+
+      <div class="heroe-ilustracion">
+        <span class="nota n1" aria-hidden="true">🎶</span>
+        <span class="nota n2" aria-hidden="true">💃</span>
+        <span class="nota n3" aria-hidden="true">🎵</span>
+        <div class="marco-luna">
+          <svg
+            viewBox="0 0 340 360"
+            role="img"
+            aria-label="Pareja bailando marinera sobre la luna"
+          >
+            <g class="pareja">
+              <g class="dama">
+                <circle cx="150" cy="92" r="18" fill="#3a2154" />
+                <path
+                  d="M150 112 C138 140 132 170 128 200 L172 200 C168 170 162 140 150 112 Z"
+                  fill="#6b3a86"
+                />
+                <path
+                  class="falda"
+                  d="M128 200 C100 232 92 272 96 300 L204 300 C208 272 200 232 172 200 Z"
+                  fill="#8a4aa8"
+                />
+                <path
+                  d="M96 298 L204 298"
+                  stroke="#f6d89a"
+                  stroke-width="5"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M150 126 C128 118 112 104 104 88"
+                  stroke="#6b3a86"
+                  stroke-width="9"
+                  fill="none"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M150 126 C172 120 188 112 198 100"
+                  stroke="#6b3a86"
+                  stroke-width="9"
+                  fill="none"
+                  stroke-linecap="round"
+                />
+                <circle cx="104" cy="88" r="5" fill="#6b3a86" />
+              </g>
+              <g class="caballero">
+                <circle cx="240" cy="108" r="15" fill="#2c1b47" />
+                <path
+                  d="M240 124 L240 198 L264 198 L264 124 Z"
+                  fill="#2c1b47"
+                />
+                <path
+                  d="M240 136 C224 130 214 122 208 112"
+                  stroke="#2c1b47"
+                  stroke-width="8"
+                  fill="none"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M240 136 L258 128"
+                  stroke="#2c1b47"
+                  stroke-width="8"
+                  stroke-linecap="round"
+                />
+                <rect
+                  x="234"
+                  y="198"
+                  width="8"
+                  height="56"
+                  rx="4"
+                  fill="#2c1b47"
+                />
+                <rect
+                  x="250"
+                  y="198"
+                  width="8"
+                  height="56"
+                  rx="4"
+                  fill="#2c1b47"
+                />
+                <path
+                  d="M232 258 L246 258"
+                  stroke="#2c1b47"
+                  stroke-width="6"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M248 258 L262 258"
+                  stroke="#2c1b47"
+                  stroke-width="6"
+                  stroke-linecap="round"
+                />
+              </g>
+            </g>
+          </svg>
+        </div>
+      </div>
+
+      <div class="flores-hero" aria-hidden="true">
+        <span class="flor hf1">🌻</span>
+        <span class="flor hf2">🌹</span>
+        <span class="flor hf3">🌷</span>
+        <span class="flor hf4">🌼</span>
+        <span class="flor hf5">🌸</span>
+        <span class="flor hf6">🌻</span>
+      </div>
+    </header>
+
+    <!-- ================= CINTA ================= -->
+    <div class="cinta" aria-hidden="true">
+      <div class="cinta-pista" id="cintaPista">
+        <span>✦ Feliz cumpleaños, Thiaris</span><span>✦ 26 de diciembre</span
+        ><span>✦ Ritmo de marinera 💃</span><span>✦ Noche de estrellas</span
+        ><span>✦ Que brille tu sonrisa</span>
+      </div>
+    </div>
+
+    <!-- ================= SOBRE TI ================= -->
+    <section class="seccion" id="sobre">
+      <p class="eyebrow aparecer">01 · Un poco de ti</p>
+      <h2 class="titulo-seccion aparecer">Lo que brilla cuando llegas</h2>
+      <p class="bajada aparecer">
+        Toca cada tarjetita para girarla y descubrir lo que hay atrás.
+      </p>
+      <div class="grid-4" id="datosGrid"></div>
+      <p class="pista-tarjetas aparecer">
+        👆 Toca las tarjetas para darles la vuelta
+      </p>
+    </section>
+
+    <!-- ================= GALERÍA ================= -->
+    <section class="seccion" id="galeria">
+      <p class="eyebrow aparecer">02 · Momentos que guardo</p>
+      <h2 class="titulo-seccion aparecer">Un rinconcito de recuerdos</h2>
+      <p class="bajada aparecer">
+        Coloca tus fotos en la carpeta <strong>imagenes</strong> con los nombres
+        que indica cada marco y la galería las mostrará sola.
+      </p>
+      <div class="mural" id="galeriaGrid"></div>
+    </section>
+
+    <!-- ================= RAZONES ================= -->
+    <section class="seccion" id="razones">
+      <p class="eyebrow aparecer">03 · Razones de oro</p>
+      <h2 class="titulo-seccion aparecer">Seis motivos para celebrarte</h2>
+      <p class="bajada aparecer">
+        Una colección pequeña de cosas que admiro de ti. Toca cada tarjeta para
+        leerla.
+      </p>
+      <div class="grid-3" id="razonesGrid"></div>
+    </section>
+
+    <!-- ================= DESEO ================= -->
+    <section class="seccion deseo-seccion" id="deseos">
+      <p class="eyebrow aparecer">04 · Pide un deseo</p>
+      <h2 class="titulo-seccion aparecer">
+        Apaga la luz interior y pide algo bonito
+      </h2>
+      <div class="zona-deseo aparecer">
+        <button class="btn-principal" id="btnDeseo">
+          ✨ Soltar una linterna de deseos
+        </button>
+        <span class="destello" id="destello" aria-hidden="true"></span>
+        <span class="deseo-flash" id="deseoFlash" aria-hidden="true"></span>
+        <p class="texto-deseo" id="textoDeseo"></p>
+        <span class="linterna" id="linterna" aria-hidden="true">🏮</span>
+      </div>
+    </section>
+
+    <!-- ================= FIESTA ================= -->
+    <section class="seccion fiesta" id="fiesta">
+      <p class="eyebrow aparecer">05 · La fiesta es tuya</p>
+      <h2 class="titulo-seccion aparecer">Enciendamos la noche</h2>
+      <p class="bajada aparecer" style="margin-inline: auto">
+        Sopla las velas, explota los globos y lanza los fuegos artificiales bajo
+        las estrellas.
+      </p>
+
+      <div class="escenario aparecer">
+        <svg
+          class="tarta"
+          viewBox="0 0 220 190"
+          role="img"
+          aria-label="Torta de cumpleaños con velas"
+        >
+          <ellipse cx="110" cy="172" rx="92" ry="12" fill="#6b4f86" />
+          <rect x="52" y="112" width="116" height="56" rx="10" fill="#f6e7d2" />
+          <rect x="72" y="72" width="76" height="46" rx="10" fill="#6b3a86" />
+          <circle cx="82" cy="72" r="7" fill="#f6e7d2" />
+          <circle cx="100" cy="70" r="7" fill="#f6e7d2" />
+          <circle cx="118" cy="70" r="7" fill="#f6e7d2" />
+          <circle cx="136" cy="72" r="7" fill="#f6e7d2" />
+          <g id="velas">
+            <rect x="92" y="34" width="7" height="38" rx="3" fill="#e9bd6f" />
+            <rect x="107" y="30" width="7" height="42" rx="3" fill="#f0a8bd" />
+            <rect x="122" y="34" width="7" height="38" rx="3" fill="#e9bd6f" />
+            <ellipse
+              class="llama"
+              cx="95.5"
+              cy="27"
+              rx="5"
+              ry="8"
+              fill="#f6c85e"
+            />
+            <ellipse
+              class="llama"
+              cx="110.5"
+              cy="23"
+              rx="5"
+              ry="8"
+              fill="#f6c85e"
+            />
+            <ellipse
+              class="llama"
+              cx="125.5"
+              cy="27"
+              rx="5"
+              ry="8"
+              fill="#f6c85e"
+            />
+            <g class="humo">
+              <circle cx="95.5" cy="14" r="4" fill="#b9a8c8" opacity=".5" />
+              <circle cx="110.5" cy="10" r="4" fill="#b9a8c8" opacity=".5" />
+              <circle cx="125.5" cy="14" r="4" fill="#b9a8c8" opacity=".5" />
+            </g>
+          </g>
+        </svg>
+
+        <div class="acciones-fiesta">
+          <button class="btn-principal" id="btnSoplar">
+            🕯️ Soplar las velas
+          </button>
+          <button class="btn-fantasma" id="btnConfeti">
+            🎉 Lluvia de confeti
+          </button>
+          <button class="btn-fantasma" id="btnFuegos">
+            🎆 Fuegos artificiales
+          </button>
+        </div>
+        <p class="texto-vela" id="textoVela"></p>
+
+        <div
+          class="globos-zona"
+          id="globosZona"
+          aria-label="Globos que se pueden explotar"
+        >
+          <span
+            class="globo g1"
+            role="button"
+            aria-label="Explotar globo"
+          ></span>
+          <span
+            class="globo g2"
+            role="button"
+            aria-label="Explotar globo"
+          ></span>
+          <span
+            class="globo g3"
+            role="button"
+            aria-label="Explotar globo"
+          ></span>
+          <span
+            class="globo g4"
+            role="button"
+            aria-label="Explotar globo"
+          ></span>
+          <span
+            class="globo g5"
+            role="button"
+            aria-label="Explotar globo"
+          ></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CARTA ================= -->
+    <section class="seccion carta-seccion" id="carta">
+      <p class="eyebrow aparecer">06 · La carta sellada</p>
+      <h2 class="titulo-seccion aparecer">Unas palabras para ti</h2>
+      <p class="bajada aparecer" style="margin-inline: auto">
+        Hay un sobre esperándote. Quítale el sello con un toque.
+      </p>
+
+      <button
+        class="sobre"
+        id="btnSobre"
+        aria-label="Abrir la carta de cumpleaños"
+      >
+        <span class="cuerpo-sobre"></span>
+        <span class="solapa"></span>
+        <span class="sello" aria-hidden="true">💌</span>
+        <span class="pie-sobre">Para Thiaris · con cariño</span>
+      </button>
+
+      <article class="carta-papel" id="cartaPapel" aria-live="polite">
+        <p class="saludo" id="cartaSaludo"></p>
+        <div id="cartaTexto"></div>
+        <div class="firma">
+          <p id="cartaFirma"></p>
+          <p class="nombre" id="cartaFirmaNombre"></p>
+        </div>
+        <button class="boton-cerrar" id="cerrarCarta">Cerrar carta</button>
+      </article>
+    </section>
+
+    <!-- ================= PIE ================= -->
+    <footer>
+      <div class="flores-pie" aria-hidden="true">
+        <span>🌻</span><span>🌹</span><span>🌷</span><span>🌼</span
+        ><span>🌸</span><span>🌹</span><span>🌻</span>
+      </div>
+      <p class="script">Hecho con cariño para ti, Thiaris</p>
+      <p style="margin-top: 8px">
+        Que tu noche se llene de risas, flores y estrellas.
+        <span class="corazon" aria-label="corazón">♥</span>
+      </p>
+    </footer>
+
+    <!-- Script externo -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
